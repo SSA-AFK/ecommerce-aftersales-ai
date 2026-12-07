@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <linearGradient id="sky-zhou" x1="40" y1="0" x2="40" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B4C7E"/>
+      <stop offset="55%" stop-color="#6B8EBF"/>
+      <stop offset="100%" stop-color="#F6B882"/>
+    </linearGradient>
+    <linearGradient id="lake-zhou" x1="40" y1="52" x2="40" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6A87C"/>
+      <stop offset="45%" stop-color="#4A729E"/>
+      <stop offset="100%" stop-color="#1E3552"/>
+    </linearGradient>
+  </defs>
+  <clipPath id="clip-zhou"><circle cx="40" cy="40" r="40"/></clipPath>
+  <g clip-path="url(#clip-zhou)">
+    <rect width="80" height="54" fill="url(#sky-zhou)"/>
+    <!-- 落日与云 -->
+    <circle cx="54" cy="30" r="8.5" fill="#FFE6B8"/>
+    <ellipse cx="24" cy="21" rx="11" ry="3.2" fill="#FFFFFF" fill-opacity=".35"/>
+    <ellipse cx="62" cy="17" rx="8" ry="2.4" fill="#FFFFFF" fill-opacity=".28"/>
+    <!-- 远山与雪峰 -->
+    <path d="M-4 54 19 26 39 54Z" fill="#3B5B82"/>
+    <path d="M19 26 13 33.5 17 32 19.5 34.5 22.5 32 25.5 34.5 19 26Z" fill="#EEF4FA"/>
+    <path d="M22 54 46 29 74 54Z" fill="#2A4263"/>
+    <path d="M46 29 40 35.5 44 34.2 46.8 36.5 50 34 53 35.8 46 29Z" fill="#F8E7D2"/>
+    <path d="M54 54 71 37 86 54Z" fill="#1F334D"/>
+    <!-- 湖面与晚霞倒影 -->
+    <rect y="53" width="80" height="27" fill="url(#lake-zhou)"/>
+    <path d="M47 58h14M44 63h18M49 68h10M20 61h12" stroke="#FFE6B8" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
