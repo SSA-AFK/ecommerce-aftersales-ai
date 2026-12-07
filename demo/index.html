@@ -4804,7 +4804,23 @@
       updateView('已记录纠偏原因并转人工复核', 'message-draft');
     });
 
+    function applyUrlPreviewParams() {
+      const params = new URLSearchParams(window.location.search);
+      const view = params.get('view');
+      const panel = params.get('panel');
+      if (view === 'dashboard' || view === 'workbench' || view === 'products') {
+        activeView = view;
+      }
+      if (panel === 'case' || panel === 'kb') {
+        panelMode = panel;
+      }
+      if (params.get('kbSample') === '1' && kbSessions[1]) {
+        activeKbSessionId = kbSessions[1].id;
+      }
+    }
+
     loadState();
+    applyUrlPreviewParams();
     render();
   </script>
 </body>
