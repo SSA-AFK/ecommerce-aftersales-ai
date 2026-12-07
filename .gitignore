@@ -1,0 +1,6 @@
+video/node_modules/
+video/.npm-cache/
+video/.remotion/
+video/out/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" width="1600" height="940" role="img" aria-labelledby="as-swimlane-title as-swimlane-desc">
+  <title id="as-swimlane-title">电商售后 AI 客服工作台 · 四泳道五阶段详细协作流程图</title>
+  <desc id="as-swimlane-desc">展示买家、一线售后客服、AI 售后助手与商品订单物流底座四条泳道，在发起接入、多源取证核验、规则分流建议、人工决策与补图回环、退款登记与数据沉淀五个阶段的完整人机协同闭环。</desc>
+  <defs>
+    <style>
+      .t-font { font-family: "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif; }
+      .stage-num { font-size: 12px; font-weight: 700; fill: #525a60; letter-spacing: 0.04em; }
+      .stage-title { font-size: 14px; font-weight: 700; fill: #181c1f; }
+      .role-title { font-size: 15.5px; font-weight: 700; fill: #181c1f; }
+      .role-sub { font-size: 11.5px; font-weight: 400; fill: #525a60; }
+      .role-pill-txt { font-size: 11px; font-weight: 600; fill: #2c3135; }
+      .node-title { font-size: 13.5px; font-weight: 700; fill: #181c1f; }
+      .node-desc { font-size: 11.5px; font-weight: 400; fill: #4f575c; }
+      .node-tag { font-size: 10.5px; font-weight: 700; }
+      .diamond-txt { font-size: 12.5px; font-weight: 700; fill: #181c1f; }
+      .edge-label { font-size: 11px; font-weight: 600; fill: #262b2f; }
+      .edge-label-muted { font-size: 10.5px; font-weight: 600; fill: #4a5257; }
+      .on-dark { fill: #ffffff; }
+      .on-dark-sub { fill: #d5dce0; }
+      .legend-txt { font-size: 12px; font-weight: 500; fill: #4a5257; }
+    </style>
+
+    <marker id="arrow-main" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2b3034"/>
+    </marker>
+    <marker id="arrow-loop" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-data" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4b6375"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1b6b3e"/>
+    </marker>
+
+    <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#181c1f" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Base -->
+  <rect width="1600" height="940" fill="#ffffff"/>
+
+  <!-- Header Row Background -->
+  <rect x="0" y="0" width="1600" height="56" fill="#ecefed"/>
+  <rect x="0" y="0" width="190" height="56" fill="#e2e6e4"/>
+
+  <!-- Swimlane Row Backgrounds -->
+  <!-- Lane 1: 买家 -->
+  <rect x="0" y="56" width="190" height="144" fill="#f1f3f2"/>
+  <rect x="190" y="56" width="1410" height="144" fill="#ffffff"/>
+  <!-- Lane 2: 一线售后客服 -->
+  <rect x="0" y="200" width="190" height="316" fill="#ecefed"/>
+  <rect x="190" y="200" width="1410" height="316" fill="#f9faf9"/>
+  <!-- Lane 3: AI 售后助手 -->
+  <rect x="0" y="516" width="190" height="206" fill="#e7eae8"/>
+  <rect x="190" y="516" width="1410" height="206" fill="#ffffff"/>
+  <!-- Lane 4: 商品 / 订单物流 / 经营底座 -->
+  <rect x="0" y="722" width="190" height="162" fill="#ecefed"/>
+  <rect x="190" y="722" width="1410" height="162" fill="#f6f8f7"/>
+
+  <!-- Footer Legend Background -->
+  <rect x="0" y="884" width="1600" height="56" fill="#eef0ef"/>
+
+  <!-- Grid Dividers -->
+  <g stroke="#d4d8d6" stroke-width="1">
+    <line x1="0" y1="56" x2="1600" y2="56"/>
+    <line x1="0" y1="200" x2="1600" y2="200"/>
+    <line x1="0" y1="516" x2="1600" y2="516"/>
+    <line x1="0" y1="722" x2="1600" y2="722"/>
+    <line x1="0" y1="884" x2="1600" y2="884"/>
+    <line x1="190" y1="0" x2="190" y2="884" stroke="#c3c8c6" stroke-width="1.2"/>
+    <line x1="472" y1="0" x2="472" y2="884" stroke-dasharray="4 4"/>
+    <line x1="754" y1="0" x2="754" y2="884" stroke-dasharray="4 4"/>
+    <line x1="1036" y1="0" x2="1036" y2="884" stroke-dasharray="4 4"/>
+    <line x1="1318" y1="0" x2="1318" y2="884" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Header Labels -->
+  <g class="t-font">
+    <text x="24" y="34" class="stage-title">协作角色 / 阶段</text>
+
+    <text x="214" y="23" class="stage-num">STAGE 01</text>
+    <text x="214" y="42" class="stage-title">多渠道发起与接入</text>
+
+    <text x="496" y="23" class="stage-num">STAGE 02</text>
+    <text x="496" y="42" class="stage-title">多源取证与核验</text>
+
+    <text x="778" y="23" class="stage-num">STAGE 03</text>
+    <text x="778" y="42" class="stage-title">规则分流与知识辅助</text>
+
+    <text x="1060" y="23" class="stage-num">STAGE 04</text>
+    <text x="1060" y="42" class="stage-title">人工决策与补图回环</text>
+
+    <text x="1342" y="23" class="stage-num">STAGE 05</text>
+    <text x="1342" y="42" class="stage-title">退款登记与数据沉淀</text>
+  </g>
+
+  <!-- Left Role Column -->
+  <g class="t-font">
+    <!-- Role 1 -->
+    <text x="24" y="96" class="role-title">买家（多渠道端）</text>
+    <text x="24" y="116" class="role-sub">淘宝 / 抖音 / 京东店铺</text>
+    <rect x="24" y="132" width="112" height="24" rx="12" fill="#e4e8e6"/>
+    <text x="80" y="148" text-anchor="middle" class="role-pill-txt">提交诉求与附件</text>
+
+    <!-- Role 2 -->
+    <text x="24" y="254" class="role-title">一线售后客服</text>
+    <text x="24" y="274" class="role-sub">工作台主会话与详情区</text>
+    <rect x="24" y="290" width="128" height="24" rx="12" fill="#fef0f0" stroke="#f6c8c8" stroke-width="1"/>
+    <text x="88" y="306" text-anchor="middle" class="role-pill-txt" fill="#b42323">人工最终确认权</text>
+    <text x="24" y="344" class="role-sub">· 核对订单与物流轨迹</text>
+    <text x="24" y="364" class="role-sub">· 确认退款 / 补图 / 复核</text>
+    <text x="24" y="384" class="role-sub">· 发起售后理赔登记</text>
+
+    <!-- Role 3 -->
+    <text x="24" y="566" class="role-title">AI 售后助手</text>
+    <text x="24" y="586" class="role-sub">规则引擎 + 流式知识库</text>
+    <rect x="24" y="602" width="128" height="24" rx="12" fill="#181c1f"/>
+    <text x="88" y="618" text-anchor="middle" class="role-pill-txt on-dark">可追溯提议 · 不越权</text>
+    <text x="24" y="652" class="role-sub">· R1/R2/R3 双证据分流</text>
+    <text x="24" y="672" class="role-sub">· 生成可编辑补图草稿</text>
+
+    <!-- Role 4 -->
+    <text x="24" y="766" class="role-title">订单 · 物流 · 商品</text>
+    <text x="24" y="786" class="role-sub">卖方数据与经营看板</text>
+    <rect x="24" y="802" width="124" height="24" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="86" y="818" text-anchor="middle" class="role-pill-txt" fill="#1d4ed8">只读拉取 &amp; 台账回写</text>
+  </g>
+
+  <!-- ================= NODES ================= -->
+  <g class="t-font" filter="url(#card-shadow)">
+    <!-- LANE 1: 买家 -->
+    <!-- S1: 发起破损退款 -->
+    <rect x="218" y="84" width="226" height="84" rx="10" fill="#ffffff" stroke="#c3c8c6" stroke-width="1.4"/>
+    <text x="234" y="110" class="node-title">提交商品破损退款申请</text>
+    <text x="234" y="131" class="node-desc">描述破损并上传照片（或暂未上传）</text>
+    <text x="234" y="150" class="node-desc">示例：杯柄断裂 / 纸箱压瘪退款</text>
+
+    <!-- S4: 买家补传照片 -->
+    <rect x="1064" y="84" width="226" height="84" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.4"/>
+    <text x="1080" y="110" class="node-title" fill="#9a3412">收到补图提醒并补传实拍</text>
+    <text x="1080" y="131" class="node-desc" fill="#92400e">拍摄商品本体及破损部位（R2 闭环）</text>
+    <text x="1080" y="150" class="node-desc" fill="#92400e">新附件实时写回原工单会话流</text>
+
+    <!-- S5: 买家收到结果 -->
+    <rect x="1346" y="84" width="226" height="84" rx="10" fill="#e8f8ee" stroke="#86efac" stroke-width="1.4"/>
+    <text x="1362" y="110" class="node-title" fill="#166534">收到退款 / 处理结果回执</text>
+    <text x="1362" y="131" class="node-desc" fill="#15803d">查看「退款申请已提交」进度通知</text>
+    <text x="1362" y="150" class="node-desc" fill="#15803d">或等待二线人工复核协商反馈</text>
+
+    <!-- LANE 2: 一线售后客服 -->
+    <!-- S1: 渠道与队列接入 -->
+    <rect x="218" y="236" width="226" height="92" rx="10" fill="#ffffff" stroke="#c3c8c6" stroke-width="1.4"/>
+    <text x="234" y="262" class="node-title">多渠道队列筛选与接入</text>
+    <text x="234" y="283" class="node-desc">在左侧渠道栏切换淘宝 / 抖音 / 京东</text>
+    <text x="234" y="302" class="node-desc">选中买家会话，主区立即呈现图文</text>
+
+    <!-- S2: 核对订单与物流 -->
+    <rect x="500" y="236" width="226" height="104" rx="10" fill="#ffffff" stroke="#c3c8c6" stroke-width="1.4"/>
+    <text x="516" y="262" class="node-title">核对订单、物流与实拍</text>
+    <text x="516" y="283" class="node-desc">展开右侧「工单详情」核验 3 项事实：</text>
+    <text x="516" y="302" class="node-desc">· 实付金额 / 运费险 / 收货地址</text>
+    <text x="516" y="321" class="node-desc">· 快递单号与 3 步竖向签收轨迹</text>
+
+    <!-- S3: 审阅建议与知识库 -->
+    <rect x="782" y="236" width="226" height="104" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="798" y="262" class="node-title" fill="#1e3a8a">复核 AI 建议与知识库</text>
+    <text x="798" y="283" class="node-desc">核对命中的规则标签与缺失项提示</text>
+    <text x="798" y="302" class="node-desc">遇争议切「知识库问答」流式查规范</text>
+    <text x="798" y="321" class="node-desc">支持一键采纳或复制推荐对客话术</text>
+
+    <!-- S4: 决策菱形 + 三条人工分支 -->
+    <polygon points="1177,220 1258,262 1177,304 1096,262" fill="#ffffff" stroke="#181c1f" stroke-width="1.8"/>
+    <text x="1177" y="258" text-anchor="middle" class="diamond-txt">人工决策</text>
+    <text x="1177" y="274" text-anchor="middle" class="node-desc">核验是否通过？</text>
+
+    <!-- S4 Branch B: 发送补图草稿 -->
+    <rect x="1064" y="334" width="226" height="72" rx="9" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.3"/>
+    <text x="1080" y="358" class="node-title" fill="#9a3412">R2 · 确认发送补图草稿</text>
+    <text x="1080" y="378" class="node-desc" fill="#92400e">底部回复框编辑发送 → 状态「待补图」</text>
+    <text x="1080" y="394" class="node-desc" fill="#92400e">支持 Enter 发送 / IME 选词不误触</text>
+
+    <!-- S4 Branch C: 转人工复核 -->
+    <rect x="1064" y="422" width="226" height="72" rx="9" fill="#fef0f0" stroke="#f6c8c8" stroke-width="1.3"/>
+    <text x="1080" y="446" class="node-title" fill="#991b1b">R3 / 纠偏 · 转人工复核</text>
+    <text x="1080" y="466" class="node-desc" fill="#7f1d1d">未签收 / 仅拍外箱 / 不采纳 AI 建议</text>
+    <text x="1080" y="482" class="node-desc" fill="#7f1d1d">弹窗选纠偏原因并填写内部交接备注</text>
+
+    <!-- S5: 确认退款与售后登记 -->
+    <rect x="1346" y="224" width="226" height="104" rx="10" fill="#181c1f" stroke="#181c1f" stroke-width="1.5"/>
+    <text x="1362" y="250" class="node-title on-dark">R1 / 特批 · 确认提交退款</text>
+    <text x="1362" y="271" class="node-desc on-dark-sub">弹窗二次核对工单、订单与退款金额</text>
+    <text x="1362" y="290" class="node-desc on-dark-sub">确认后更新状态「退款申请已提交」</text>
+    <text x="1362" y="309" class="node-desc on-dark-sub">按钮自动置灰防重复提交</text>
+
+    <rect x="1346" y="356" width="226" height="92" rx="10" fill="#ffffff" stroke="#2b3034" stroke-width="1.5"/>
+    <text x="1362" y="382" class="node-title">工单售后登记与留痕</text>
+    <text x="1362" y="403" class="node-desc">登记理赔类型（破损/物流/补发）</text>
+    <text x="1362" y="422" class="node-desc">指定责任归属并写入详情与会话流</text>
+
+    <!-- LANE 3: AI 售后助手 -->
+    <!-- S2: 双证据交叉校验 -->
+    <rect x="500" y="556" width="226" height="106" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+    <text x="516" y="582" class="node-title">双证据自动交叉校验</text>
+    <text x="516" y="603" class="node-desc">输入 1：物流签收（signed / 未签收）</text>
+    <text x="516" y="622" class="node-desc">输入 2：照片核验（破损 / 缺图 / 模糊）</text>
+    <text x="516" y="642" class="node-desc">仅引用系统事实，买家留言仅作背景</text>
+
+    <!-- S3: R1/R2/R3 规则引擎 -->
+    <rect x="782" y="544" width="226" height="132" rx="10" fill="#181c1f" stroke="#181c1f" stroke-width="1.5"/>
+    <text x="798" y="570" class="node-title on-dark">R1 / R2 / R3 规则引擎输出</text>
+    <rect x="796" y="582" width="198" height="24" rx="5" fill="#1b6b3e"/>
+    <text x="806" y="598" class="node-tag on-dark">R1 双证齐全 → 建议直退</text>
+    <rect x="796" y="612" width="198" height="24" rx="5" fill="#b45309"/>
+    <text x="806" y="628" class="node-tag on-dark">R2 已签缺图 → 生成补图草稿</text>
+    <rect x="796" y="642" width="198" height="24" rx="5" fill="#b42323"/>
+    <text x="806" y="658" class="node-tag on-dark">R3 异常/未签 → 建议人工复核</text>
+
+    <!-- S4: 流式知识库与重算 -->
+    <rect x="1064" y="556" width="226" height="106" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+    <text x="1080" y="582" class="node-title" fill="#1e3a8a">流式知识库 &amp; 补图重算</text>
+    <text x="1080" y="603" class="node-desc" fill="#1e40af">结合当前工单上下文流式解答规范</text>
+    <text x="1080" y="622" class="node-desc" fill="#1e40af">支持新建多会话与历史提问搜索</text>
+    <text x="1080" y="642" class="node-desc" fill="#1e40af">买家补传新图后自动重新评估规则</text>
+
+    <!-- LANE 4: 底座 -->
+    <!-- S1: 多渠道汇聚 -->
+    <rect x="218" y="756" width="226" height="92" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+    <text x="234" y="782" class="node-title">多店铺工单接入层</text>
+    <text x="234" y="803" class="node-desc">统一归一化淘宝 / 抖音 / 京东工单</text>
+    <text x="234" y="822" class="node-desc">绑定工单号、订单号与商品 SKU</text>
+
+    <!-- S2: 订单物流与商品中心 -->
+    <rect x="500" y="756" width="226" height="92" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+    <text x="516" y="782" class="node-title">订单 · 物流 · 商品中心</text>
+    <text x="516" y="803" class="node-desc">拉取实付/运费险与 3 步快递轨迹</text>
+    <text x="516" y="822" class="node-desc">同步 8 款在售商品 SKU 与易碎政策</text>
+
+    <!-- S3: 售后知识库 -->
+    <rect x="782" y="756" width="226" height="92" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+    <text x="798" y="782" class="node-title">只读售后知识库</text>
+    <text x="798" y="803" class="node-desc">陶瓷/玻璃破损标准、外箱压瘪判定</text>
+    <text x="798" y="822" class="node-desc">到账时效与异常件交接规范</text>
+
+    <!-- S5: 仪表盘与台账回写 -->
+    <rect x="1346" y="756" width="226" height="92" rx="10" fill="#ffffff" stroke="#1b6b3e" stroke-width="1.4"/>
+    <text x="1362" y="782" class="node-title" fill="#166534">经营看板与台账持久化</text>
+    <text x="1362" y="803" class="node-desc">实时更新待处理角标与退款汇总</text>
+    <text x="1362" y="822" class="node-desc">沉淀售后登记记录（本地持久化）</text>
+  </g>
+
+  <!-- ================= CONNECTORS ================= -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" class="t-font">
+    <!-- 1. 买家提交 -> 客服接入 -->
+    <path d="M 331 168 L 331 236" stroke="#2b3034" stroke-width="1.8" marker-end="url(#arrow-main)"/>
+    <text x="341" y="206" class="edge-label">新售后单</text>
+
+    <!-- 2. 客服接入 <-> 底座汇聚 -->
+    <path d="M 331 328 L 331 756" stroke="#4b6375" stroke-width="1.3" stroke-dasharray="5 4" marker-start="url(#arrow-data)" marker-end="url(#arrow-data)"/>
+
+    <!-- 3. 客服接入 -> 核对订单物流 -->
+    <path d="M 444 282 L 500 282" stroke="#2b3034" stroke-width="1.8" marker-end="url(#arrow-main)"/>
+
+    <!-- 4. 底座订单物流 -> AI 双证据校验 -> 客服核对 -->
+    <path d="M 613 756 L 613 662" stroke="#4b6375" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arrow-data)"/>
+    <text x="622" y="712" class="edge-label-muted">拉取签收与订单</text>
+
+    <path d="M 613 556 L 613 340" stroke="#2b3034" stroke-width="1.6" marker-end="url(#arrow-main)"/>
+    <text x="622" y="454" class="edge-label">回显核验状态</text>
+
+    <!-- 5. AI 双证据校验 -> R1/R2/R3 规则引擎 -->
+    <path d="M 726 609 L 782 609" stroke="#2b3034" stroke-width="1.8" marker-end="url(#arrow-main)"/>
+
+    <!-- 6. 知识库底座 -> 规则引擎 & 流式问答 -->
+    <path d="M 895 756 L 895 676" stroke="#4b6375" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arrow-data)"/>
+    <path d="M 1008 802 L 1177 802 L 1177 662" stroke="#4b6375" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow-data)"/>
+    <text x="1086" y="794" class="edge-label-muted">引用规范与话术</text>
+
+    <!-- 7. 规则引擎 -> 客服审阅建议 -->
+    <path d="M 895 544 L 895 340" stroke="#2b3034" stroke-width="1.8" marker-end="url(#arrow-main)"/>
+    <text x="904" y="446" class="edge-label">输出建议与依据</text>
+
+    <!-- 8. 客服核对 -> 客服审阅 -> 人工决策菱形 -->
+    <path d="M 726 288 L 782 288" stroke="#2b3034" stroke-width="1.8" marker-end="url(#arrow-main)"/>
+    <path d="M 1008 262 L 1096 262" stroke="#2b3034" stroke-width="1.8" marker-end="url(#arrow-main)"/>
+
+    <!-- 9. 人工决策 -> R1 确认退款 -->
+    <path d="M 1258 262 L 1346 262" stroke="#1b6b3e" stroke-width="2" marker-end="url(#arrow-green)"/>
+    <rect x="1268" y="240" width="66" height="18" rx="4" fill="#e8f8ee"/>
+    <text x="1301" y="253" text-anchor="middle" class="edge-label" fill="#166534">R1 通过</text>
+
+    <!-- 10. 人工决策 -> R2 发送补图草稿 -->
+    <path d="M 1177 304 L 1177 334" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow-loop)"/>
+
+    <!-- 11. 人工决策 -> R3 转人工复核（左侧绕行） -->
+    <path d="M 1096 262 L 1050 262 L 1050 458 L 1064 458" stroke="#b42323" stroke-width="1.6" marker-end="url(#arrow-main)"/>
+    <rect x="1038" y="394" width="24" height="17" rx="4" fill="#fef0f0" stroke="#f6c8c8" stroke-width="0.8"/>
+    <text x="1050" y="406" text-anchor="middle" class="edge-label" fill="#991b1b">R3</text>
+
+    <!-- 12. R2 发送补图 -> 买家补传（上行虚线） -->
+    <path d="M 1290 370 L 1304 370 L 1304 126 L 1290 126" stroke="#b45309" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#arrow-loop)"/>
+    <rect x="1220" y="176" width="76" height="18" rx="4" fill="#fff7ed" stroke="#fed7aa" stroke-width="0.8"/>
+    <text x="1258" y="189" text-anchor="middle" class="edge-label" fill="#b45309">下发补图请求</text>
+
+    <!-- 13. 买家补传 -> 回到 STAGE 02 重新校验（顶部回环虚线） -->
+    <path d="M 1064 126 L 613 126 L 613 236" stroke="#b45309" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-loop)"/>
+    <rect x="752" y="114" width="168" height="22" rx="11" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+    <text x="836" y="129" text-anchor="middle" class="edge-label" fill="#b45309">补传照片回流 → 重新核验</text>
+
+    <!-- 14. 确认退款 -> 买家收到回执 -->
+    <path d="M 1459 224 L 1459 168" stroke="#1b6b3e" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+    <text x="1468" y="196" class="edge-label" fill="#166534">状态回执</text>
+
+    <!-- 15. 确认退款 / 转人工 -> 售后登记 -->
+    <path d="M 1459 328 L 1459 356" stroke="#2b3034" stroke-width="1.6" marker-end="url(#arrow-main)"/>
+    <path d="M 1290 458 L 1332 458 L 1332 402 L 1346 402" stroke="#2b3034" stroke-width="1.5" marker-end="url(#arrow-main)"/>
+
+    <!-- 16. 售后登记 -> 经营看板与台账回写 -->
+    <path d="M 1459 448 L 1459 756" stroke="#1b6b3e" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow-green)"/>
+    <text x="1468" y="614" class="edge-label" fill="#166534">写入台账与看板</text>
+
+    <!-- 17. 流式知识库 <-> 客服审阅 -->
+    <path d="M 1064 609 L 1022 609 L 1022 308 L 1008 308" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrow-data)"/>
+  </g>
+
+  <!-- ================= FOOTER LEGEND ================= -->
+  <g class="t-font" transform="translate(24, 902)">
+    <text x="0" y="14" class="legend-txt" font-weight="700" fill="#181c1f">图例说明：</text>
+
+    <line x1="88" y1="10" x2="128" y2="10" stroke="#2b3034" stroke-width="1.8" marker-end="url(#arrow-main)"/>
+    <text x="138" y="14" class="legend-txt">主业务流转</text>
+
+    <line x1="232" y1="10" x2="272" y2="10" stroke="#1b6b3e" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+    <text x="282" y="14" class="legend-txt">R1 退款直通 / 结果回写</text>
+
+    <line x1="454" y1="10" x2="494" y2="10" stroke="#b45309" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrow-loop)"/>
+    <text x="504" y="14" class="legend-txt">R2 补图请求与回流重算</text>
+
+    <line x1="684" y1="10" x2="724" y2="10" stroke="#4b6375" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arrow-data)"/>
+    <text x="734" y="14" class="legend-txt">订单 / 物流 / 知识库拉取</text>
+
+    <rect x="920" y="0" width="18" height="18" rx="4" fill="#181c1f"/>
+    <text x="946" y="14" class="legend-txt">AI 核心引擎 / 人工确认门禁</text>
+
+    <text x="1550" y="14" text-anchor="end" class="legend-txt">电商售后 AI 客服工作台 · 四泳道五阶段协同架构</text>
+  </g>
+</svg>
